@@ -29,7 +29,7 @@ work = "2.10.1"
 
 # Kotlin libraries
 coil = "3.6.3"
-ktor = "3.6.1"
+ktor = "3.6.2"
 kotlinxCoroutines = "1.11.0"
 kotlinxSerializationJson = "1.13.0"
 
